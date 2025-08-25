@@ -14,12 +14,12 @@ export function StartMockWorker({children}: {children: React.ReactNode}) {
       setMockReady(true);
     }
 
-    // enableMocks();
+    enableMocks();
   }, []);
 
-  // if (!isMockReady) {
-  //   return <div>Loading mocks...</div>;
-  // }
+  if (!isMockReady) {
+    return <div>Loading mocks...</div>;
+  }
 
   return <>{children}</> ;
 }
